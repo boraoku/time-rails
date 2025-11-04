@@ -153,7 +153,7 @@
       text-align: center;
       color: #00ff66;
       font-size: 0.9em;
-      margin-top: -20px;
+      margin-top: 0px;
       margin-bottom: 30px;
       letter-spacing: 10px;
       text-transform: uppercase;
@@ -711,6 +711,13 @@
       100% { transform: translateY(10px); }
     }
 
+    @media (min-width: 1024px) {
+      .subtitle {
+        font-size: 1.125em; /* 25% larger than 0.9em */
+        min-height: calc(1.125em * 1.4 * 3);
+      }
+    }
+
     @media (max-width: 768px) {
       .container {
         padding: 30px 20px;
@@ -811,7 +818,6 @@
   <div class="scanlines"></div>
   
   <div class="container">
-    <h1>Synch your watches!</h1>
     <div class="subtitle" id="subtitle">Not an hour sooner, not an hour later.</div>
     
     <div class="input-section">
